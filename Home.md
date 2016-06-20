@@ -11,4 +11,4 @@ Welcome to the Text-Maze-4 wiki!
 ###requirements:     
 * Operating System: should run on any os that supports python and pygame of sufficient versions.
 * python version: has been tested successfully on both 2.x and 3.x
-* Pygame version: has been tested on 1.9.1
+* Pygame version: has been tested on 1.9.1, very likely will work on other versions.
